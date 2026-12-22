@@ -1,8 +1,0 @@
-streamlit
-pandas
-plotly
-requests
-scipy
-casparser
-pdfplumber
-yfinance
